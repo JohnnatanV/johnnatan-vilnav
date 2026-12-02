@@ -1,0 +1,44 @@
+{
+  "name": "Johnnatan Villaneda Navarro",
+  "brandShort": "JV · BI Portfolio",
+  "role": "Ingeniero Industrial & Analista de Business Intelligence",
+  "tagline": "Transformo datos operativos, comerciales y financieros en dashboards ejecutivos e insights accionables usando SQL, Power BI, Looker Studio, Python y Excel Avanzado.",
+  "location": "Cali, Valle del Cauca, Colombia (Disponible Remoto / Híbrido)",
+  "availability": "Disponible para posiciones BI, Analítica de Datos y proyectos Freelance",
+  "email": "joh.villaneda@gmail.com",
+  "phone": "(+57) 319 464 8162",
+  "website": "https://johnnatan.vilnav.link",
+  "pdfUrl": "",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/johnnatan-villaneda",
+    "github": "https://github.com/JohnnatanV",
+    "novypro": "",
+    "tableauPublic": ""
+  },
+  "kpis": [
+    {
+      "value": "BI + Ops",
+      "label": "Ingeniero Industrial",
+      "detail": "Datos, procesos y logística"
+    },
+    {
+      "value": "Power BI",
+      "label": "& Looker Studio",
+      "detail": "Dashboards ejecutivos y KPIs"
+    },
+    {
+      "value": "MySQL",
+      "label": "& Python (Pandas)",
+      "detail": "ETL, modelado y automatización"
+    },
+    {
+      "value": "Remoto",
+      "label": "Inglés B1 / B2",
+      "detail": "Experiencia con equipo EE. UU."
+    }
+  ],
+  "about": [
+    "Ingeniero Industrial y Analista de Business Intelligence con experiencia en análisis, transformación y visualización de datos para el seguimiento de indicadores y la gestión empresarial. Manejo SQL (MySQL), Power BI (DAX), Looker Studio, Excel Avanzado y Python (Pandas, NumPy) para la construcción de reportes, dashboards ejecutivos, automatización de procesos y consolidación de información.",
+    "Combino experiencia en entornos de BI, e-commerce, operaciones y logística, integrando gestión de procesos y mejora continua con análisis cuantitativo para optimizar el margen operativo, asegurar la calidad de los datos y facilitar la toma de decisiones estratégicas."
+  ]
+}

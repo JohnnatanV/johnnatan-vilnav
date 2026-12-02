@@ -1,0 +1,110 @@
+[
+  {
+    "id": "store-inventory-balance-bi",
+    "title": "Store Inventory Balance — End-to-End Retail BI Analytics",
+    "category": "End-to-End BI",
+    "year": "2026",
+    "featured": true,
+    "impact": "$525.6k en ventas perdidas y $36.3k en capital atrapado identificados",
+    "summary": "Análisis integral de balance de inventario para una cadena retail de 5 tiendas (Urbanas y Suburbanas) y 110 SKUs durante 91 días: auditoría de calidad de datos, Star Schema en PostgreSQL, Dashboard Ejecutivo en Metabase y App Interactiva en Streamlit + DuckDB + Plotly.",
+    "problem": "El dataset crudo (50,850 filas) presentaba duplicados, IDs inconsistentes, formatos mixtos de fecha/moneda y anomalías en inventario. A nivel de negocio, existía un desequilibrio oculto entre quiebres de stock en tiendas urbanas y merma por vencimiento en tiendas suburbanas.",
+    "solution": "Pipeline reproducible Bronze → Silver → Gold: limpieza con Polars/DuckDB (eliminación de 800 duplicados y reconstrucción matemática de anomalías mediante la ecuación de balance de inventario), modelado dimensional Star Schema en PostgreSQL (`dim_date`, `dim_store`, `dim_product`, `fact_inventory_daily` + vistas KPI), dashboard ejecutivo en Metabase (Docker) y demo pública en Streamlit.",
+    "results": [
+      "Detectado que las tiendas Urbanas generan el 78.2% de los ingresos ($1.74M) pero concentran el 98.6% de las ventas perdidas por quiebre ($518.1k).",
+      "Identificadas 54 referencias Slow Mover (<10% del surtido) que retienen $36,331.50 — el 53.6% del capital total en inventario.",
+      "Visibilizado el doble impacto en perecederos (Fresh Produce y Dairy & Eggs): 91.9% de unidades vencidas y $252.9k en ingresos perdidos."
+    ],
+    "stack": ["PostgreSQL", "Star Schema", "Polars", "DuckDB", "Metabase", "Streamlit", "Plotly", "Docker"],
+    "metrics": [
+      { "label": "Ingresos analizados", "value": "$2.22M" },
+      { "label": "Margen bruto", "value": "43.12%" },
+      { "label": "Ventas perdidas", "value": "$525.6k" }
+    ],
+    "thumbnail": "assets/images/projects/store-inventory-balance-bi.png",
+    "accent": "emerald",
+    "embedUrl": "https://store-inventory-balance-bi.streamlit.app/?embed=true",
+    "repoUrl": "https://github.com/JohnnatanV/store-inventory-balance-bi",
+    "liveUrl": "https://store-inventory-balance-bi.streamlit.app/"
+  },
+  {
+    "id": "ecommerce-executive-bi",
+    "title": "Dashboard Ejecutivo de Margen y Operación E-commerce",
+    "category": "Power BI",
+    "year": "2024",
+    "featured": true,
+    "impact": "Visibilidad ejecutiva del margen operativo e indicadores clave",
+    "summary": "Tablero ejecutivo en Power BI conectado a consultas SQL (MySQL) para monitorear ventas, costos, rentabilidad y desempeño financiero-operativo en e-commerce.",
+    "problem": "La información financiera y operativa se encontraba fragmentada en múltiples tablas operativas, dificultando el seguimiento consolidado del margen y la toma de decisiones ágil por parte de la gerencia.",
+    "solution": "Integración y automatización de reportes mediante consultas MySQL (joins, agregaciones y validaciones de calidad) conectadas a un modelo semántico en Power BI con medidas DAX para seguimiento de margen y KPIs ejecutivos.",
+    "results": [
+      "Monitoreo centralizado de indicadores de gestión para la alta gerencia.",
+      "Automatización del flujo de consolidación garantizando disponibilidad e integridad del dato.",
+      "Identificación de oportunidades para optimizar el margen operativo."
+    ],
+    "stack": ["Power BI", "DAX", "MySQL", "ETL", "KPIs Financieros"],
+    "metrics": [
+      { "label": "Motor de datos", "value": "MySQL" },
+      { "label": "Visualización", "value": "Power BI" },
+      { "label": "Enfoque", "value": "Margen" }
+    ],
+    "thumbnail": "",
+    "accent": "blue",
+    "embedUrl": "",
+    "repoUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "id": "mysql-looker-analytics",
+    "title": "Modelo Relacional MySQL y Tablero de Rendimiento en Looker Studio",
+    "category": "Looker Studio",
+    "year": "2025",
+    "featured": false,
+    "impact": "Seguimiento automatizado de KPIs y asignación eficiente de recursos",
+    "summary": "Diseño de modelo relacional en MySQL para extracción, transformación y validación de grandes volúmenes de datos conectados a tableros interactivos en Looker Studio.",
+    "problem": "Se requería consolidar y validar datos operativos masivos de forma recurrente para detectar patrones de desempeño y apoyar la asignación eficiente de negocios.",
+    "solution": "Construcción de vistas y consultas SQL optimizadas en MySQL con reglas de validación, alimentando dashboards interactivos en Looker Studio orientados a monitoreo continuo.",
+    "results": [
+      "Flujos analíticos automatizados con validación estructurada de datos.",
+      "Visibilidad clara de patrones de comportamiento operativo.",
+      "Soporte directo a decisiones estratégicas y asignación de recursos."
+    ],
+    "stack": ["MySQL", "Looker Studio", "Modelado Relacional", "SQL", "Automatización"],
+    "metrics": [
+      { "label": "Arquitectura", "value": "Relacional" },
+      { "label": "Dashboard", "value": "Looker" },
+      { "label": "Foco", "value": "KPIs Ops" }
+    ],
+    "thumbnail": "",
+    "accent": "amber",
+    "embedUrl": "",
+    "repoUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "id": "python-etl-automation",
+    "title": "Automatización ETL y Limpieza de Datos con Python & Excel",
+    "category": "Python & ETL",
+    "year": "2025",
+    "featured": false,
+    "impact": "Datos limpios, estructurados y listos para análisis repetible",
+    "summary": "Flujo analítico con Python (Pandas, Polars y NumPy) y Excel Avanzado (Power Query / Macros) para depuración, estandarización e identificación de tendencias.",
+    "problem": "Fuentes heterogéneas con formatos inconsistentes y registros duplicados consumían tiempo manual antes de poder analizar tendencias o alimentar tableros.",
+    "solution": "Pipeline reproducible de limpieza, transformación y validación de datos con Python combinado con plantillas automatizadas en Power Query para entrega rápida a negocio.",
+    "results": [
+      "Estandarización de reglas de calidad y limpieza sobre múltiples archivos fuente.",
+      "Detección más rápida de anomalías, patrones y tendencias operativas.",
+      "Base estructurada lista para consumo en Power BI, Looker Studio o Metabase."
+    ],
+    "stack": ["Python", "Pandas", "Polars", "NumPy", "Power Query", "Excel Avanzado"],
+    "metrics": [
+      { "label": "Procesamiento", "value": "Python" },
+      { "label": "Integración", "value": "ETL" },
+      { "label": "Salida", "value": "BI Ready" }
+    ],
+    "thumbnail": "",
+    "accent": "violet",
+    "embedUrl": "",
+    "repoUrl": "",
+    "liveUrl": ""
+  }
+]

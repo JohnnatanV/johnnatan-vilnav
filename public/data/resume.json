@@ -1,0 +1,103 @@
+{
+  "experience": [
+    {
+      "role": "Analista de Datos BI",
+      "company": "Acelat – E-commerce Agency",
+      "location": "Remoto (Estados Unidos)",
+      "period": "Julio 2023 — Noviembre 2024",
+      "summary": "Diseño y administración de soluciones de Business Intelligence, automatización de reportes y análisis financiero-operativo para la alta gerencia en un entorno de e-commerce.",
+      "achievements": [
+        "Diseñé, desarrollé y administré dashboards ejecutivos en Power BI y Looker Studio, facilitando el monitoreo de indicadores de gestión a la alta gerencia.",
+        "Automaticé el sistema de reportes e integración de datos operativos mediante consultas SQL (MySQL), asegurando la disponibilidad, calidad e integridad de la información.",
+        "Analicé información financiera y operativa compleja, extrayendo conclusiones relevantes que permitieron optimizar el margen operativo y respaldar la toma de decisiones."
+      ],
+      "technologies": ["Power BI", "DAX", "Looker Studio", "MySQL", "KPIs Financieros", "E-commerce"]
+    },
+    {
+      "role": "Analista de Inteligencia de Negocios Freelance",
+      "company": "Independiente",
+      "location": "Remoto",
+      "period": "Marzo 2025 — Septiembre 2025",
+      "summary": "Consultoría analítica enfocada en modelado relacional, automatización de flujos de trabajo de datos y tableros de seguimiento de desempeño.",
+      "achievements": [
+        "Construí y administré modelos relacionales en MySQL para extraer, transformar y validar datos masivos, generando insights de alto valor para la toma de decisiones estratégicas.",
+        "Desarrollé e implementé tableros de control en Looker Studio para el seguimiento de métricas clave de rendimiento y apoyo en la asignación eficiente de negocios.",
+        "Lideré iniciativas de automatización de flujos de trabajo analíticos, identificando patrones de comportamiento operativo para la optimización del negocio."
+      ],
+      "technologies": ["MySQL", "Looker Studio", "Modelado Relacional", "ETL", "Automatización"]
+    },
+    {
+      "role": "Auxiliar de Operaciones y Control de Datos",
+      "company": "Fox Logistic",
+      "location": "Cali, Colombia",
+      "period": "Octubre 2025 — Abril 2026",
+      "summary": "Control cuantitativo de operaciones logísticas, monitoreo continuo de inventarios y consolidación de indicadores de productividad por turno.",
+      "achievements": [
+        "Procesé y validé órdenes de producto basándome en especificaciones cuantitativas, garantizando el control de calidad y la precisión en los volúmenes de salida.",
+        "Realicé el monitoreo continuo de niveles de inventario, identificando umbrales críticos de stock y generando alertas oportunas para optimizar la cadena de reabastecimiento.",
+        "Consolidé y documenté reportes de cierre de operación al finalizar cada turno, registrando métricas de productividad, volumen de pedidos e incidencias para el seguimiento operativo."
+      ],
+      "technologies": ["Control de Datos", "Gestión de Inventarios", "Excel Avanzado", "Reportes Operativos", "Logística"]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Bases de Datos & Análisis de Datos",
+      "icon": "database",
+      "skills": [
+        { "name": "SQL (MySQL, PostgreSQL, DuckDB, Star Schema)", "level": 92 },
+        { "name": "Flujos ETL, Limpieza y Calidad de Datos", "level": 90 },
+        { "name": "Python (Pandas, Polars, NumPy, SQLAlchemy)", "level": 85 },
+        { "name": "Identificación de Patrones y Tendencias", "level": 88 }
+      ]
+    },
+    {
+      "title": "Indicadores & Visualización",
+      "icon": "chart",
+      "skills": [
+        { "name": "Power BI (DAX y Tableros Ejecutivos)", "level": 92 },
+        { "name": "Looker Studio, Metabase & Streamlit (Plotly)", "level": 90 },
+        { "name": "Construcción e Interpretación de KPIs", "level": 94 },
+        { "name": "Modelado Dimensional & Relacional", "level": 90 }
+      ]
+    },
+    {
+      "title": "Automatización & Ofimática",
+      "icon": "pipeline",
+      "skills": [
+        { "name": "Excel Avanzado (Power Query, DAX, Macros)", "level": 94 },
+        { "name": "Reportes Automatizados", "level": 90 },
+        { "name": "Google Sheets", "level": 88 }
+      ]
+    },
+    {
+      "title": "Gestión & Mejora Continua",
+      "icon": "briefcase",
+      "skills": [
+        { "name": "Optimización de Procesos Internos", "level": 92 },
+        { "name": "Monitoreo y Alertamiento Oportuno", "level": 90 },
+        { "name": "Control de Calidad y Mejora Continua", "level": 90 },
+        { "name": "Transformación Digital", "level": 85 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ingeniería Industrial",
+      "institution": "Politécnico Grancolombiano — Cali, Colombia",
+      "period": "2016 — 2019",
+      "details": "Enfoque en Mejora de Procesos y Gestión de Operaciones."
+    },
+    {
+      "degree": "Tecnólogo en Gestión Logística",
+      "institution": "Servicio Nacional de Aprendizaje (SENA) — Palmira, Colombia",
+      "period": "2008 — 2010",
+      "details": "Gestión de cadena de abastecimiento, inventarios y operaciones logísticas."
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    { "name": "Español", "level": "Nativo" },
+    { "name": "Inglés", "level": "Intermedio B1/B2 — Conversación y Redacción Profesional" }
+  ]
+}

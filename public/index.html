@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Johnnatan Villaneda Navarro — Portfolio BI &amp; Curriculum Vitae</title>
+  <meta name="description" content="Portfolio BI y Curriculum Vitae de Johnnatan Villaneda Navarro — Ingeniero Industrial y Analista de Business Intelligence (SQL, Power BI, Looker Studio, Python, Excel Avanzado)." />
+  <meta property="og:title" content="Johnnatan Villaneda Navarro — Portfolio BI &amp; Curriculum Vitae" />
+  <meta property="og:description" content="Ingeniero Industrial y Analista de Business Intelligence especializado en Power BI, Looker Studio, MySQL, Python y gestión de operaciones." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://johnnatan.vilnav.link/" />
+  <link rel="canonical" href="https://johnnatan.vilnav.link/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/print.css" media="print" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="14" fill="currentColor" fill-opacity="0.12"/>
+            <rect x="13" y="34" width="9" height="17" rx="3" fill="#38BDF8"/>
+            <rect x="27.5" y="23" width="9" height="28" rx="3" fill="#0284C7"/>
+            <rect x="42" y="13" width="9" height="38" rx="3" fill="#10B981"/>
+          </svg>
+        </span>
+        <span id="brand-name" class="brand-text">BI.Portfolio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos BI</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Stack &amp; Skills</a>
+        <a href="#educacion">Formación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a id="header-cv-btn" href="cv.html" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Ver CV / PDF</span>
+        </a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#proyectos">Proyectos BI</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#habilidades">Stack &amp; Skills</a>
+      <a href="#educacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+      <a href="cv.html" class="mobile-cv-link">Abrir CV Imprimible (PDF)</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="profile-availability">Disponible para nuevos proyectos BI</span>
+          </div>
+          <h1 id="profile-name" class="hero-title">Johnnatan Villaneda Navarro</h1>
+          <p id="profile-role" class="hero-role">Ingeniero Industrial &amp; Analista de Business Intelligence</p>
+          <p id="profile-tagline" class="hero-tagline">
+            Transformo datos operativos, comerciales y financieros en dashboards ejecutivos e insights accionables usando SQL, Power BI, Looker Studio, Python y Excel Avanzado.
+          </p>
+
+          <div class="hero-meta">
+            <span id="profile-location" class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Cali, Valle del Cauca, Colombia</span>
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Explorar Proyectos BI</a>
+            <a id="hero-cv-btn" href="cv.html" class="btn btn-secondary">Formato Curriculum (PDF)</a>
+            <a href="#contacto" class="btn btn-ghost">Contactar</a>
+          </div>
+
+          <div id="social-links" class="social-row" aria-label="Redes profesionales"></div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Resumen ejecutivo">
+          <div class="dashboard-preview-card">
+            <div class="preview-header">
+              <div class="preview-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="preview-label">Executive BI Summary</span>
+              <span class="preview-badge">LIVE DATA</span>
+            </div>
+            <div id="kpi-grid" class="kpi-grid"></div>
+            <div class="preview-chart-box">
+              <div class="chart-caption">
+                <span>Impacto Analítico por Dominio</span>
+                <span class="mono-text">BI · SQL · ETL · FP&amp;A</span>
+              </div>
+              <div class="mini-bars" aria-hidden="true">
+                <div class="mini-bar-col"><span style="height: 78%"></span><label>BI</label></div>
+                <div class="mini-bar-col"><span style="height: 92%"></span><label>SQL</label></div>
+                <div class="mini-bar-col"><span style="height: 84%"></span><label>DAX</label></div>
+                <div class="mini-bar-col"><span style="height: 70%"></span><label>ETL</label></div>
+                <div class="mini-bar-col"><span style="height: 88%"></span><label>KPI</label></div>
+                <div class="mini-bar-col"><span style="height: 96%"></span><label>UX</label></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="perfil" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Perfil Profesional</span>
+          <h2>Datos claros, modelos sólidos y foco en negocio</h2>
+        </div>
+        <div id="about-content" class="about-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div>
+            <span class="eyebrow">Casos de Estudio &amp; Dashboards</span>
+            <h2>Portfolio de Proyectos BI</h2>
+            <p class="section-subtitle">
+              Cada proyecto detalla el problema de negocio, la arquitectura de datos, métricas de impacto y vista interactiva.
+            </p>
+          </div>
+          <div id="project-filters" class="filter-bar" role="tablist" aria-label="Filtrar proyectos por categoría"></div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience / CV Timeline -->
+    <section id="experiencia" class="section section-alt">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div>
+            <span class="eyebrow">Curriculum Vitae</span>
+            <h2>Experiencia Profesional</h2>
+          </div>
+          <a id="section-cv-btn" href="cv.html" class="btn btn-secondary btn-sm">
+            Abrir versión imprimible / PDF
+          </a>
+        </div>
+
+        <div id="experience-timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="habilidades" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Competencias Técnicas y de Negocio</span>
+          <h2>Stack Tecnológico BI</h2>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="educacion" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Formación Académica</span>
+          <h2 id="education-section-title">Educación e Idiomas</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credential-column">
+            <h3 class="column-title">Educación</h3>
+            <div id="education-list" class="stack-list"></div>
+          </div>
+          <div class="credential-column">
+            <div id="certifications-block" hidden>
+              <h3 class="column-title">Certificaciones</h3>
+              <div id="certifications-list" class="stack-list"></div>
+            </div>
+            <div id="languages-block">
+              <h3 class="column-title">Idiomas</h3>
+              <div id="languages-list" class="pill-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">Contacto Directo</span>
+            <h2>¿Buscas potenciar tus datos y reportes?</h2>
+            <p class="section-subtitle">
+              Disponible para posiciones de Business Intelligence, Data Analytics y proyectos de consultoría en visualización y modelado de datos.
+            </p>
+          </div>
+          <div id="contact-actions" class="contact-actions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 BI Portfolio. Desplegado con GitHub Actions &amp; Cloudflare Pages.</p>
+      <div class="footer-links">
+        <a href="#inicio">Volver arriba</a>
+        <a href="cv.html">Versión CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="badge"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Cerrar detalle del proyecto">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# Redirecciones para Cloudflare Pages
+# Ejemplo: /cv-pdf /assets/docs/CV-BI.pdf 302
+/404 /index.html 404

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Johnnatan Villaneda Navarro</title>
+  <meta name="description" content="Curriculum Vitae de Johnnatan Villaneda Navarro — Ingeniero Industrial y Analista de Business Intelligence." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/print.css" />
+</head>
+<body class="cv-page-body">
+  <div class="cv-toolbar no-print">
+    <div class="cv-toolbar-inner">
+      <a href="index.html" class="btn btn-secondary btn-sm">← Volver al Portfolio</a>
+      <div class="cv-toolbar-actions">
+        <a id="cv-static-pdf" href="#" class="btn btn-ghost btn-sm" hidden download>Descargar PDF adjunto</a>
+        <button id="print-cv-btn" type="button" class="btn btn-primary btn-sm">
+          Imprimir / Guardar como PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <article class="cv-sheet" aria-label="Curriculum Vitae">
+    <header class="cv-header">
+      <div>
+        <h1 id="cv-name">Johnnatan Villaneda Navarro</h1>
+        <p id="cv-role" class="cv-role">Ingeniero Industrial &amp; Analista de Business Intelligence</p>
+      </div>
+      <div id="cv-contact" class="cv-contact-list"></div>
+    </header>
+
+    <section class="cv-section">
+      <h2>Resumen Profesional</h2>
+      <p id="cv-summary"></p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experiencia Profesional</h2>
+      <div id="cv-experience"></div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Proyectos Destacados de Business Intelligence</h2>
+      <div id="cv-projects"></div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Habilidades y Stack Técnico</h2>
+      <div id="cv-skills" class="cv-skills-grid"></div>
+    </section>
+
+    <div class="cv-two-col">
+      <section class="cv-section">
+        <h2>Educación</h2>
+        <div id="cv-education"></div>
+      </section>
+      <section class="cv-section">
+        <h2 id="cv-creds-heading">Idiomas</h2>
+        <div id="cv-certifications"></div>
+        <div id="cv-languages" class="cv-languages"></div>
+      </section>
+    </div>
+  </article>
+
+  <script src="assets/js/cv.js" defer></script>
+</body>
+</html>
