@@ -28,24 +28,24 @@
   },
   {
     "id": "ecommerce-executive-bi",
-    "title": "Dashboard Ejecutivo de Margen y Operación E-commerce",
-    "category": "Power BI",
+    "title": "Migración a MySQL y Reporting Comercial Multi-Cliente E-commerce",
+    "category": "SQL & Looker Studio",
     "year": "2024",
     "featured": true,
-    "impact": "Visibilidad ejecutiva del margen operativo e indicadores clave",
-    "summary": "Tablero ejecutivo en Power BI conectado a consultas SQL (MySQL) para monitorear ventas, costos, rentabilidad y desempeño financiero-operativo en e-commerce.",
-    "problem": "La información financiera y operativa se encontraba fragmentada en múltiples tablas operativas, dificultando el seguimiento consolidado del margen y la toma de decisiones ágil por parte de la gerencia.",
-    "solution": "Integración y automatización de reportes mediante consultas MySQL (joins, agregaciones y validaciones de calidad) conectadas a un modelo semántico en Power BI con medidas DAX para seguimiento de margen y KPIs ejecutivos.",
+    "impact": "Cartera de hasta 20 clientes y +10 reportes diarios estandarizados",
+    "summary": "Migración del procesamiento de reportes de ventas desde Google Sheets hacia MySQL con scripts SQL reutilizables integrados a dashboards en Looker Studio.",
+    "problem": "El procesamiento de reportes semanales y mensuales de ventas e inversión en marketing para una cartera de hasta 20 clientes en hojas de cálculo dificultaba la estandarización y escalabilidad diaria.",
+    "solution": "Migración a base relacional en MySQL con scripts SQL reutilizables (agregaciones y lógica condicional) para limpieza y transformación, integrando los datos procesados en Google Sheets y Looker Studio.",
     "results": [
-      "Monitoreo centralizado de indicadores de gestión para la alta gerencia.",
-      "Automatización del flujo de consolidación garantizando disponibilidad e integridad del dato.",
-      "Identificación de oportunidades para optimizar el margen operativo."
+      "Estandarización de la limpieza y estructuración de datos comerciales en una base relacional MySQL.",
+      "Soporte estable a jornadas operativas con más de 10 reportes diarios de seguimiento e investigación comercial.",
+      "Procesamiento unificado de ventas e inversión en marketing para hasta 20 clientes e-commerce."
     ],
-    "stack": ["Power BI", "DAX", "MySQL", "ETL", "KPIs Financieros"],
+    "stack": ["MySQL", "SQL", "Looker Studio", "Google Sheets", "E-commerce"],
     "metrics": [
-      { "label": "Motor de datos", "value": "MySQL" },
-      { "label": "Visualización", "value": "Power BI" },
-      { "label": "Enfoque", "value": "Margen" }
+      { "label": "Cartera clientes", "value": "Hasta 20" },
+      { "label": "Ritmo diario", "value": "10+ rep." },
+      { "label": "Motor", "value": "MySQL" }
     ],
     "thumbnail": "",
     "accent": "blue",
@@ -55,24 +55,24 @@
   },
   {
     "id": "mysql-looker-analytics",
-    "title": "Modelo Relacional MySQL y Tablero de Rendimiento en Looker Studio",
+    "title": "Modelo Relacional MySQL y Rentabilidad E-commerce de Ropa",
     "category": "Looker Studio",
     "year": "2025",
     "featured": false,
-    "impact": "Seguimiento automatizado de KPIs y asignación eficiente de recursos",
-    "summary": "Diseño de modelo relacional en MySQL para extracción, transformación y validación de grandes volúmenes de datos conectados a tableros interactivos en Looker Studio.",
-    "problem": "Se requería consolidar y validar datos operativos masivos de forma recurrente para detectar patrones de desempeño y apoyar la asignación eficiente de negocios.",
-    "solution": "Construcción de vistas y consultas SQL optimizadas en MySQL con reglas de validación, alimentando dashboards interactivos en Looker Studio orientados a monitoreo continuo.",
+    "impact": "Consolidación de pedidos e identificación de productos más rentables",
+    "summary": "Diseño de modelo relacional en MySQL para inventarios, costos y facturas de venta conectado a dashboards comerciales en Looker Studio para un e-commerce de ropa.",
+    "problem": "Múltiples fuentes de pedidos, costos e inventarios impedían medir con claridad la rentabilidad real por producto y su relación con los ingresos generados.",
+    "solution": "Construcción y administración de modelos relacionales en MySQL con flujos de procesamiento SQL optimizados, consolidando fuentes de pedidos en tableros interactivos en Looker Studio.",
     "results": [
-      "Flujos analíticos automatizados con validación estructurada de datos.",
-      "Visibilidad clara de patrones de comportamiento operativo.",
-      "Soporte directo a decisiones estratégicas y asignación de recursos."
+      "Identificación de los productos de mayor rentabilidad y su aporte real a los ingresos.",
+      "Consolidación centralizada de múltiples fuentes de pedidos comerciales.",
+      "Optimización de la actualización y disponibilidad de reportes mediante flujos SQL."
     ],
-    "stack": ["MySQL", "Looker Studio", "Modelado Relacional", "SQL", "Automatización"],
+    "stack": ["MySQL", "Looker Studio", "Modelado Relacional", "SQL", "Rentabilidad"],
     "metrics": [
-      { "label": "Arquitectura", "value": "Relacional" },
+      { "label": "Arquitectura", "value": "MySQL" },
       { "label": "Dashboard", "value": "Looker" },
-      { "label": "Foco", "value": "KPIs Ops" }
+      { "label": "Foco", "value": "Rentabilidad" }
     ],
     "thumbnail": "",
     "accent": "amber",

@@ -175,6 +175,25 @@
         `).join('');
     }
 
+    const pdfUrl = safeUrl(profile.pdfUrl);
+    if (pdfUrl) {
+      const bindDownload = (el, label) => {
+        if (!el) return;
+        el.href = pdfUrl;
+        el.setAttribute('download', 'CV_Johnnatan_Villaneda.pdf');
+        const span = el.querySelector('span');
+        if (span) {
+          span.textContent = label;
+        } else {
+          el.textContent = label;
+        }
+      };
+
+      bindDownload(document.getElementById('header-cv-btn'), 'Descargar CV (PDF)');
+      bindDownload(document.getElementById('hero-cv-btn'), 'Descargar CV (PDF)');
+      bindDownload(document.querySelector('.mobile-cv-link'), 'Descargar CV (PDF)');
+    }
+
     const contactActions = document.getElementById('contact-actions');
     if (contactActions) {
       const buttons = [];
@@ -184,7 +203,11 @@
       if (profile.social && safeUrl(profile.social.linkedin)) {
         buttons.push(`<a href="${escapeHtml(safeUrl(profile.social.linkedin))}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>`);
       }
-      buttons.push(`<a href="cv.html" class="btn btn-secondary">Ver / Descargar CV</a>`);
+      if (pdfUrl) {
+        buttons.push(`<a href="${escapeHtml(pdfUrl)}" download="CV_Johnnatan_Villaneda.pdf" class="btn btn-secondary">Descargar CV (PDF)</a>`);
+      } else {
+        buttons.push(`<a href="cv.html" class="btn btn-secondary">Ver / Descargar CV</a>`);
+      }
       contactActions.innerHTML = buttons.join('');
     }
 

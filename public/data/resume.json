@@ -1,83 +1,81 @@
 {
   "experience": [
     {
-      "role": "Analista de Datos BI",
-      "company": "Acelat – E-commerce Agency",
-      "location": "Remoto (Estados Unidos)",
-      "period": "Julio 2023 — Noviembre 2024",
-      "summary": "Diseño y administración de soluciones de Business Intelligence, automatización de reportes y análisis financiero-operativo para la alta gerencia en un entorno de e-commerce.",
+      "role": "Auxiliar de Operaciones y Control de Datos",
+      "company": "Fox Logistic",
+      "location": "Cali, Colombia",
+      "period": "Octubre 2025 — Abril 2026",
+      "summary": "Control cuantitativo de órdenes de producto, monitoreo de inventario crítico y reportes de cierre de turno en Excel.",
       "achievements": [
-        "Diseñé, desarrollé y administré dashboards ejecutivos en Power BI y Looker Studio, facilitando el monitoreo de indicadores de gestión a la alta gerencia.",
-        "Automaticé el sistema de reportes e integración de datos operativos mediante consultas SQL (MySQL), asegurando la disponibilidad, calidad e integridad de la información.",
-        "Analicé información financiera y operativa compleja, extrayendo conclusiones relevantes que permitieron optimizar el margen operativo y respaldar la toma de decisiones."
+        "Procesé y validé órdenes de producto mediante controles cuantitativos, asegurando la consistencia de registros y el cumplimiento de especificaciones operativas.",
+        "Monitoreé niveles de inventario e identifiqué stock crítico para apoyar la planificación del reabastecimiento.",
+        "Elaboré reportes de cierre de turno en Excel con KPIs de productividad, volúmenes procesados e incidencias."
       ],
-      "technologies": ["Power BI", "DAX", "Looker Studio", "MySQL", "KPIs Financieros", "E-commerce"]
+      "technologies": ["Excel Avanzado", "Control de Inventarios", "KPIs Operativos", "Control de Datos", "Logística"]
     },
     {
       "role": "Analista de Inteligencia de Negocios Freelance",
       "company": "Independiente",
       "location": "Remoto",
       "period": "Marzo 2025 — Septiembre 2025",
-      "summary": "Consultoría analítica enfocada en modelado relacional, automatización de flujos de trabajo de datos y tableros de seguimiento de desempeño.",
+      "summary": "Modelado relacional en MySQL, dashboards comerciales en Looker Studio y flujos SQL de automatización de reportes.",
       "achievements": [
-        "Construí y administré modelos relacionales en MySQL para extraer, transformar y validar datos masivos, generando insights de alto valor para la toma de decisiones estratégicas.",
-        "Desarrollé e implementé tableros de control en Looker Studio para el seguimiento de métricas clave de rendimiento y apoyo en la asignación eficiente de negocios.",
-        "Lideré iniciativas de automatización de flujos de trabajo analíticos, identificando patrones de comportamiento operativo para la optimización del negocio."
+        "Diseñé y administré modelos relacionales en MySQL para estructurar y validar inventarios, costos y facturas de venta, identificando los productos de mayor rentabilidad y su relación con los ingresos generados.",
+        "Desarrollé dashboards en Looker Studio para el seguimiento comercial de un e-commerce de ropa, consolidando múltiples fuentes de pedidos en una estructura centralizada.",
+        "Implementé flujos de procesamiento en SQL que optimizaron la actualización y disponibilidad de los reportes."
       ],
-      "technologies": ["MySQL", "Looker Studio", "Modelado Relacional", "ETL", "Automatización"]
+      "technologies": ["MySQL", "Looker Studio", "Modelado Relacional", "SQL", "E-commerce"]
     },
     {
-      "role": "Auxiliar de Operaciones y Control de Datos",
-      "company": "Fox Logistic",
-      "location": "Cali, Colombia",
-      "period": "Octubre 2025 — Abril 2026",
-      "summary": "Control cuantitativo de operaciones logísticas, monitoreo continuo de inventarios y consolidación de indicadores de productividad por turno.",
+      "role": "Analista de Datos BI",
+      "company": "Acelat – E-commerce Agency",
+      "location": "Remoto (Estados Unidos)",
+      "period": "Julio 2023 — Noviembre 2024",
+      "summary": "Gestión de información comercial y operativa de una cartera de hasta 20 clientes, migración de reportes hacia MySQL y dashboards en Looker Studio.",
       "achievements": [
-        "Procesé y validé órdenes de producto basándome en especificaciones cuantitativas, garantizando el control de calidad y la precisión en los volúmenes de salida.",
-        "Realicé el monitoreo continuo de niveles de inventario, identificando umbrales críticos de stock y generando alertas oportunas para optimizar la cadena de reabastecimiento.",
-        "Consolidé y documenté reportes de cierre de operación al finalizar cada turno, registrando métricas de productividad, volumen de pedidos e incidencias para el seguimiento operativo."
+        "Gestioné información comercial y operativa de una cartera de hasta 20 clientes, procesando reportes semanales y mensuales de ventas e inversión en marketing.",
+        "Migré el procesamiento de reportes de ventas desde Google Sheets hacia MySQL, estandarizando la limpieza y estructuración de datos en una base relacional.",
+        "Desarrollé scripts SQL reutilizables con agregaciones y lógica condicional para limpiar y transformar datos.",
+        "Integré los datos procesados en Google Sheets y Looker Studio para actualizar dashboards de seguimiento e investigación comercial, gestionando jornadas con más de 10 reportes diarios."
       ],
-      "technologies": ["Control de Datos", "Gestión de Inventarios", "Excel Avanzado", "Reportes Operativos", "Logística"]
+      "technologies": ["MySQL", "SQL", "Looker Studio", "Google Sheets", "E-commerce", "Marketing Analytics"]
     }
   ],
   "skillGroups": [
     {
-      "title": "Bases de Datos & Análisis de Datos",
+      "title": "Bases de Datos & Modelado",
       "icon": "database",
       "skills": [
-        { "name": "SQL (MySQL, PostgreSQL, DuckDB, Star Schema)", "level": 92 },
-        { "name": "Flujos ETL, Limpieza y Calidad de Datos", "level": 90 },
-        { "name": "Python (Pandas, Polars, NumPy, SQLAlchemy)", "level": 85 },
-        { "name": "Identificación de Patrones y Tendencias", "level": 88 }
+        { "name": "SQL (MySQL, PostgreSQL, DuckDB)", "level": 92 },
+        { "name": "Modelado Relacional y Star Schema", "level": 90 },
+        { "name": "Limpieza y Validación de Datos", "level": 90 }
       ]
     },
     {
-      "title": "Indicadores & Visualización",
+      "title": "BI & Visualización",
       "icon": "chart",
       "skills": [
-        { "name": "Power BI (DAX y Tableros Ejecutivos)", "level": 92 },
-        { "name": "Looker Studio, Metabase & Streamlit (Plotly)", "level": 90 },
-        { "name": "Construcción e Interpretación de KPIs", "level": 94 },
-        { "name": "Modelado Dimensional & Relacional", "level": 90 }
+        { "name": "Looker Studio", "level": 92 },
+        { "name": "Metabase & Streamlit (Plotly)", "level": 88 },
+        { "name": "Power BI (DAX, Power Query)", "level": 86 }
       ]
     },
     {
-      "title": "Automatización & Ofimática",
+      "title": "Programación, ETL & Entorno",
       "icon": "pipeline",
       "skills": [
-        { "name": "Excel Avanzado (Power Query, DAX, Macros)", "level": 94 },
-        { "name": "Reportes Automatizados", "level": 90 },
-        { "name": "Google Sheets", "level": 88 }
+        { "name": "Python (Polars, Pandas, NumPy, SQLAlchemy)", "level": 86 },
+        { "name": "Excel Avanzado & Google Sheets", "level": 94 },
+        { "name": "Git / GitHub & Docker", "level": 82 }
       ]
     },
     {
-      "title": "Gestión & Mejora Continua",
+      "title": "Gestión & Negocio",
       "icon": "briefcase",
       "skills": [
-        { "name": "Optimización de Procesos Internos", "level": 92 },
-        { "name": "Monitoreo y Alertamiento Oportuno", "level": 90 },
-        { "name": "Control de Calidad y Mejora Continua", "level": 90 },
-        { "name": "Transformación Digital", "level": 85 }
+        { "name": "Definición de KPIs", "level": 94 },
+        { "name": "Control de Inventarios", "level": 92 },
+        { "name": "Análisis y Mejora de Procesos", "level": 92 }
       ]
     }
   ],
@@ -98,6 +96,6 @@
   "certifications": [],
   "languages": [
     { "name": "Español", "level": "Nativo" },
-    { "name": "Inglés", "level": "Intermedio B1/B2 — Conversación y Redacción Profesional" }
+    { "name": "Inglés", "level": "Intermedio B1/B2 — Conversación y redacción profesional" }
   ]
 }

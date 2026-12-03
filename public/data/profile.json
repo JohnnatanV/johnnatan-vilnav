@@ -2,13 +2,13 @@
   "name": "Johnnatan Villaneda Navarro",
   "brandShort": "JV · BI Portfolio",
   "role": "Ingeniero Industrial & Analista de Business Intelligence",
-  "tagline": "Transformo datos operativos, comerciales y financieros en dashboards ejecutivos e insights accionables usando SQL, Power BI, Looker Studio, Python y Excel Avanzado.",
+  "tagline": "Ingeniero Industrial y Analista de Business Intelligence con experiencia en modelado, transformación y visualización de datos para e-commerce, operaciones y logística usando SQL, Looker Studio, Excel avanzado, Python y Power BI.",
   "location": "Cali, Valle del Cauca, Colombia (Disponible Remoto / Híbrido)",
   "availability": "Disponible para posiciones BI, Analítica de Datos y proyectos Freelance",
   "email": "joh.villaneda@gmail.com",
   "phone": "(+57) 319 464 8162",
   "website": "https://johnnatan.vilnav.link",
-  "pdfUrl": "",
+  "pdfUrl": "assets/docs/cv_johnnatan_villaneda.pdf",
   "social": {
     "linkedin": "https://www.linkedin.com/in/johnnatan-villaneda",
     "github": "https://github.com/JohnnatanV",
@@ -19,17 +19,17 @@
     {
       "value": "BI + Ops",
       "label": "Ingeniero Industrial",
-      "detail": "Datos, procesos y logística"
+      "detail": "E-commerce, operaciones y logística"
     },
     {
-      "value": "Power BI",
-      "label": "& Looker Studio",
-      "detail": "Dashboards ejecutivos y KPIs"
+      "value": "SQL",
+      "label": "MySQL · Postgres · DuckDB",
+      "detail": "Modelado relacional y Star Schema"
     },
     {
-      "value": "MySQL",
-      "label": "& Python (Pandas)",
-      "detail": "ETL, modelado y automatización"
+      "value": "BI & ETL",
+      "label": "Looker · Power BI · Python",
+      "detail": "Metabase, Streamlit, Polars y Pandas"
     },
     {
       "value": "Remoto",
@@ -38,7 +38,7 @@
     }
   ],
   "about": [
-    "Ingeniero Industrial y Analista de Business Intelligence con experiencia en análisis, transformación y visualización de datos para el seguimiento de indicadores y la gestión empresarial. Manejo SQL (MySQL), Power BI (DAX), Looker Studio, Excel Avanzado y Python (Pandas, NumPy) para la construcción de reportes, dashboards ejecutivos, automatización de procesos y consolidación de información.",
-    "Combino experiencia en entornos de BI, e-commerce, operaciones y logística, integrando gestión de procesos y mejora continua con análisis cuantitativo para optimizar el margen operativo, asegurar la calidad de los datos y facilitar la toma de decisiones estratégicas."
+    "Ingeniero Industrial y Analista de Business Intelligence con experiencia en modelado, transformación y visualización de datos para entornos de e-commerce, operaciones y logística. Experiencia en SQL, Looker Studio y Excel avanzado, junto con manejo de Python y Power BI para automatizar reportes, estructurar información y generar indicadores clave orientados a la toma de decisiones.",
+    "Combino fundamentos de Ingeniería Industrial y mejora de procesos con herramientas modernas de analítica (MySQL, PostgreSQL, DuckDB, Polars, Pandas, Metabase y Streamlit) para estandarizar flujos de datos, controlar inventarios y entregar tableros accionables."
   ]
 }
