@@ -27,6 +27,33 @@
     "liveUrl": "https://store-inventory-balance-bi.streamlit.app/"
   },
   {
+    "id": "subsidios-vivienda-colombia",
+    "title": "Subsidios de Vivienda en Colombia (2003–2026) — BI End-to-End",
+    "category": "End-to-End BI",
+    "year": "2026",
+    "featured": true,
+    "impact": "1,008M hogares y $20,43B COP analizados (91,28% efectividad)",
+    "summary": "Análisis BI end-to-end del histórico de subsidios de vivienda en Colombia (87.173 registros · 1.069 municipios): arquitectura Medallion con Polars + Parquet, Modelo Estrella SQL en DuckDB y dashboard interactivo en Streamlit + Plotly.",
+    "problem": "El histórico oficial (87.173 filas) omitía IDs de resolución y presentaba 30.393 filas repetidas (cuya eliminación ciega habría borrado $1,43B COP), 16.988 códigos DIVIPOLA sin ceros iniciales, 62 municipios homónimos y 47 registros en cero.",
+    "solution": "Pipeline Medallion autocontenido (Bronze → Silver → Gold): auditoría 100% texto, ETL en Polars con Data Quality Gates hacia Parquet (compresión 11×), estandarización DIVIPOLA y taxonomía de 6 líneas de política y 5 macro-estados, Modelo Estrella SQL en DuckDB (4 dimensiones + fact_subsidios + 5 vistas KPI) y app pública en Streamlit + Plotly.",
+    "results": [
+      "Concentración territorial (Regla 2/50): apenas 21 municipios (2% del total) concentran el 50,81% de los hogares subsidiados (512.250), frente a solo 1,47% en 400 municipios pequeños.",
+      "Dos líneas concentran el 78% del presupuesto: Mi Casa Ya ($9,22B COP / 45,1%, con 96,7% de efectividad) y Vivienda Gratuita & VIPA ($6,75B COP / 33,0%).",
+      "Identificada una brecha de 87.947 hogares ($0,95B COP no efectivos), liderada por vencimientos de vigencia (40.148 hogares)."
+    ],
+    "stack": ["Polars", "DuckDB", "Star Schema", "SQL", "Parquet", "Streamlit", "Plotly", "Python"],
+    "metrics": [
+      { "label": "Hogares analizados", "value": "1,008M" },
+      { "label": "Monto COP", "value": "$20,43B" },
+      { "label": "Efectividad", "value": "91,28%" }
+    ],
+    "thumbnail": "assets/images/projects/subsidios-vivienda-colombia.png",
+    "accent": "blue",
+    "embedUrl": "https://subsidios-vivienda-colombia.streamlit.app/?embed=true",
+    "repoUrl": "https://github.com/JohnnatanV/subsidios_vivienda_asignados_col",
+    "liveUrl": "https://subsidios-vivienda-colombia.streamlit.app/"
+  },
+  {
     "id": "ecommerce-executive-bi",
     "title": "Migración a MySQL y Reporting Comercial Multi-Cliente E-commerce",
     "category": "SQL & Looker Studio",
