@@ -15,6 +15,8 @@ Thumbs.db
 # Logs y temporales
 *.log
 tmp/
+__pycache__/
+*.pyc
 
 # Archivos privados locales (no subir a GitHub)
 private/

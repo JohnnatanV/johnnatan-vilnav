@@ -1,0 +1,33 @@
+name: Keep Streamlit Dashboards Awake
+
+on:
+  schedule:
+    # Todos los días a las 12:00 UTC (7:00 AM hora Colombia)
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  keep-awake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    name: Wake Streamlit Apps
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright and Chromium
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Visit and wake Streamlit dashboards
+        run: python scripts/wake_streamlit.py
