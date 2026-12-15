@@ -10,10 +10,10 @@ from __future__ import annotations
 import json
 import re
 import sys
+import time
 from pathlib import Path
 from urllib.parse import urlparse
 
-from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
 
 PROJECTS_PATH = Path(__file__).resolve().parent.parent / "public" / "data" / "projects.json"
@@ -41,15 +41,40 @@ def load_streamlit_urls() -> list[str]:
 
 
 def find_wakeup_button(page):
-    by_testid = page.locator(WAKEUP_BUTTON_SELECTOR)
-    if by_testid.count() > 0 and by_testid.first.is_visible():
-        return by_testid.first
+    for frame in page.frames:
+        try:
+            by_testid = frame.locator(WAKEUP_BUTTON_SELECTOR)
+            if by_testid.count() > 0 and by_testid.first.is_visible():
+                return by_testid.first
 
-    by_role = page.get_by_role("button", name=WAKEUP_TEXT_RE)
-    if by_role.count() > 0 and by_role.first.is_visible():
-        return by_role.first
+            by_role = frame.get_by_role("button", name=WAKEUP_TEXT_RE)
+            if by_role.count() > 0 and by_role.first.is_visible():
+                return by_role.first
+        except Exception:
+            continue
 
     return None
+
+
+def is_app_ready(page) -> bool:
+    """Comprueba el contenedor de Streamlit en la página principal y en sus iframes."""
+    for frame in page.frames:
+        try:
+            container = frame.locator(APP_CONTAINER_SELECTOR)
+            if container.count() > 0 and container.first.is_visible():
+                return True
+        except Exception:
+            continue
+    return False
+
+
+def wait_for_app_ready(page, timeout_s: float) -> bool:
+    deadline = time.monotonic() + timeout_s
+    while time.monotonic() < deadline:
+        if is_app_ready(page):
+            return True
+        page.wait_for_timeout(1_500)
+    return False
 
 
 def wake_url(browser, url: str) -> bool:
@@ -59,36 +84,30 @@ def wake_url(browser, url: str) -> bool:
 
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=60_000)
-        page.wait_for_timeout(5_000)
 
-        wakeup_btn = find_wakeup_button(page)
-        if wakeup_btn is not None:
-            print("    Estado: dormida. Haciendo clic en el botón de reactivación...")
-            wakeup_btn.click()
-            page.wait_for_selector(APP_CONTAINER_SELECTOR, timeout=120_000)
-            page.wait_for_timeout(5_000)
-            print("    Estado: reactivada y cargada correctamente.")
-            return True
-
-        # Si ya estaba activa (o terminando de arrancar), esperar al contenedor de Streamlit
-        try:
-            page.wait_for_selector(APP_CONTAINER_SELECTOR, timeout=45_000)
-            page.wait_for_timeout(4_000)
-            print("    Estado: activa (sesión renovada).")
-            return True
-        except PlaywrightTimeoutError:
-            # Revisar de nuevo por si el botón de reactivación tardó en aparecer
+        # Esperar hasta 45s a que aparezca el dashboard o el botón de reactivación
+        deadline = time.monotonic() + 45
+        while time.monotonic() < deadline:
             wakeup_btn = find_wakeup_button(page)
             if wakeup_btn is not None:
-                print("    Estado: dormida (detección tardía). Reactivando...")
+                print("    Estado: dormida. Haciendo clic en el botón de reactivación...")
                 wakeup_btn.click()
-                page.wait_for_selector(APP_CONTAINER_SELECTOR, timeout=120_000)
-                page.wait_for_timeout(5_000)
-                print("    Estado: reactivada y cargada correctamente.")
+                if wait_for_app_ready(page, timeout_s=120):
+                    page.wait_for_timeout(5_000)
+                    print(f"    Estado: reactivada y cargada correctamente ({page.title()!r}).")
+                    return True
+                print(f"    Error: tiempo agotado esperando arranque tras reactivar ({page.title()!r}).")
+                return False
+
+            if is_app_ready(page):
+                page.wait_for_timeout(4_000)
+                print(f"    Estado: activa y sesión renovada ({page.title()!r}).")
                 return True
 
-            print(f"    Advertencia: no se detectó el contenedor de Streamlit (título: {page.title()!r}).")
-            return False
+            page.wait_for_timeout(1_500)
+
+        print(f"    Advertencia: no se detectó el contenedor de Streamlit (título: {page.title()!r}).")
+        return False
     except Exception as exc:
         print(f"    Error verificando {url}: {exc}")
         return False
